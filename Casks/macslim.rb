@@ -1,6 +1,6 @@
 cask "macslim" do
-  version "0.1.2"
-  sha256 "ef7a07675473098336ef86317c330b4353ec88eda94be37bdde22e9eaac1b4b6"
+  version "0.1.3"
+  sha256 "d05c5bbfbd92b5756172aea99b588f14bfc139d1a5cf8813f4f9026534e27217"
 
   url "https://github.com/duoan/macslim/releases/download/v#{version}/MacSlim-#{version}.zip"
   name "MacSlim"
@@ -19,6 +19,7 @@ cask "macslim" do
   end
 
   zap trash: [
+    "~/Library/Application Support/Deep Clean",
     "~/Library/Application Support/MacSlim",
     "~/Library/Caches/io.github.duoan.MacSlim",
     "~/Library/HTTPStorages/io.github.duoan.MacSlim",
