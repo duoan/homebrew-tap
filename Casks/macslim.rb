@@ -1,6 +1,6 @@
 cask "macslim" do
-  version "0.1.3"
-  sha256 "d05c5bbfbd92b5756172aea99b588f14bfc139d1a5cf8813f4f9026534e27217"
+  version "0.1.4"
+  sha256 "2ede053d7232365017ca040a646b2b85751bd579241348686591255196931535"
 
   url "https://github.com/duoan/macslim/releases/download/v#{version}/MacSlim-#{version}.zip"
   name "MacSlim"
